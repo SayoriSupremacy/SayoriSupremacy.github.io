@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <title>Oma portfolio</title>
+</head>
+<body>
+
+    <h1>Tervetuloa portfoliooni!</h1>
+
+    <h2>Minusta</h2>
+    <p>Hei! Olen opiskelija ja tämä on oma portfoliosivuni.</p>
+
+    <h2>Osaamiseni</h2>
+    <p>Olen harjoitellut ohjelmointia ja verkkosivujen tekemistä.</p>
+
+    <h2>Projektini</h2>
+    <p>Tänne voin lisätä tekemiäni kouluprojekteja.</p>
+
+    <h2>Yhteystiedot</h2>
+    <p>Kiitos vierailusta!</p>
+
+</body>
+</html>
